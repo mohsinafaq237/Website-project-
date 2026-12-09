@@ -1,13 +1,17 @@
+/* ----------------------------MAIN PAGE STYLE-------------------------- */
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #f0f4f0;
-    color: #222;
+    background-color: white;
+    color: black;
 }
 
+
+/* --------------------------------HEADER---------------------------------*/
+
 header {
-    background-color: #064d2c;
+    background-color: green;
     color: white;
     text-align: center;
     padding: 25px;
@@ -17,78 +21,126 @@ header h1 {
     font-size: 35px;
 }
 
+
+/*------------------------------NAVIGATION BAR-----------------------------*/
+
 nav {
-    background-color: #222;
+    background-color: black;
     text-align: center;
     padding: 15px;
 }
 
 nav a {
     color: white;
-    text-decoration: none;
     margin: 12px;
-    font-weight: bold;
+    font-size: 16px;
 }
 
 nav a:hover {
     color: lightgreen;
 }
 
+
+/*-----------------------------------HERO SECTION-----------------------*/
+
+.hero {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+
+/*----------------------------------MAIN CONTENT--------------------------*/
+
 .content {
     text-align: center;
     padding: 25px;
 }
 
+
+/*----------------------------------CONTENT CARDS--------------------------*/
+
 .card {
     display: inline-block;
     background-color: white;
-    width: 220px;
-    padding: 20px;
-    margin: 12px;
-    border-radius: 10px;
-    box-shadow: 0 2px 6px gray;
+    width: 300px;
+    padding: 30px;
+    margin: 40px;
+    border: 2px solid black;
 }
 
 .card h3 {
-    color: #064d2c;
+    color: black;
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 15px;
+    color: black;
 }
 
 .card img {
-    width: 130px;
-    height: 110px;
-    object-fit: contain;
+    width: 300px;
+    height: 250px;
 }
 
-form {
+
+/*---------------------------------HISTORY PAGE--------------------------*/
+
+.history-card {
     width: 80%;
-    max-width: 650px;
+    text-align: left;
+}
+
+/*-----------------------------------FORMS-------------------------------*/
+
+form {
+    width: 60%;
     margin: 25px auto;
     background-color: white;
     padding: 20px;
-    border-radius: 10px;
+    border: 1px solid black;
 }
+
+
+/*----------------------------------TABLE--------------------------------*/
 
 table {
     width: 100%;
 }
 
-td, th {
+td,
+th {
     padding: 10px;
 }
 
-input[type="text"], textarea {
+/*-------------------------------FORM FIELDS------------------------------*/
+
+input,
+textarea {
     width: 95%;
     padding: 8px;
 }
+
+
+/*---------------------------------BUTTONS---------------------------------*/
 
 .buttons {
     text-align: center;
 }
 
+
+/*---------------------------------FOOTER-----------------------------------*/
+
 footer {
-    background-color: #222;
+    background-color: black;
     color: white;
     text-align: center;
     padding: 15px;
     margin-top: 30px;
+}
+
+footer a {
+    color: lightgreen;
 }
